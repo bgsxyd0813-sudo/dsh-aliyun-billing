@@ -1,0 +1,89 @@
+{
+  "name": "@local/aliyun-billing",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Alibaba Cloud voucher and cash balance for DeepSeek Harness and DSH Go.",
+  "license": "MIT",
+  "author": "bgsxyd0813-sudo",
+  "homepage": "https://github.com/bgsxyd0813-sudo/dsh-aliyun-billing#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bgsxyd0813-sudo/dsh-aliyun-billing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bgsxyd0813-sudo/dsh-aliyun-billing/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-go",
+    "alibaba-cloud",
+    "billing",
+    "plugin"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "dsh-go.js",
+    "dsh-go-runtime.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "阿里云余额",
+      "en": "Alibaba Cloud balance"
+    },
+    "icon": "wallet",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "balance-strip",
+          "icon": "wallet",
+          "panel": "aliyun-balance"
+        }
+      ],
+      "panels": [
+        {
+          "id": "aliyun-balance",
+          "title": {
+            "zh": "阿里云余额",
+            "en": "Alibaba balance"
+          },
+          "icon": "wallet",
+          "placement": [
+            "features",
+            "plugin"
+          ],
+          "presentation": "sheet"
+        }
+      ]
+    }
+  }
+}

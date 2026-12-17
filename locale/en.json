@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Alibaba Cloud balance",
+    "description": "View your Alibaba Cloud voucher balance, topped-up cash balance, and their estimated total. On desktop DSH open Alibaba Cloud balance in the left sidebar; on the DSH Go mobile App, tap the balance strip above the composer to open the native panel. Uses a dedicated read-only RAM AccessKey with Alibaba Cloud BSS OpenAPI; the key stays in DSH credentials on the host and is used only by the Host."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "阿里云余额",
+    "description": "查看阿里云费用与成本账户的代金券余额、充值余额及两者合计。桌面 DSH 在左侧「阿里云余额」打开；手机 DSH Go 在输入框上方显示余额状态条，点按打开原生面板。通过专用只读 RAM AccessKey 调用阿里云 BSS OpenAPI；AccessKey 保存在主机 DSH 凭据中，只由 Host 使用。"
+  }
+}
